@@ -7,7 +7,7 @@ Un pagaré es un documento en el que se establece la promesa de una persona para
 
  el descuento de pagarés se trata de una acción que no representa más que la venta del pagaré en una fecha anterior a su vencimiento.
 
-Eempresas de créditos o bancos que ofrecen sus servicios de descuento de pagarés.Las pymes y  medianas empresas, así como los autónomos, usan  a este servicio ya que usan este metodo de adelanto de facturas tienen sumas reducidas de liquidez.las empresas recurren al descuento de pagaré con la intención de conseguir una liquidez a un menor costo.
+Empresas de créditos o bancos que ofrecen sus servicios de descuento de pagarés.Las pymes y  medianas empresas, así como los autónomos, usan  a este servicio ya que usan este metodo de adelanto de facturas tienen sumas reducidas de liquidez.las empresas recurren al descuento de pagaré con la intención de conseguir una liquidez a un menor costo.
 
 
 ### ¿Ventajas y desventajas de descontar un pagaré?
