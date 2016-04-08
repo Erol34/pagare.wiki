@@ -16,3 +16,21 @@ Que son las ventajas y desventajas del descuento de pagarés  para las personas 
 
 La desventaja de esto es que adelantar el cobro de una factura tiene un precio y por consecuencia el margen de  beneficio de la empresa que adelante el cobro bajarà. La empresa que se encarga de descontar el pagaré se lleva una pequeña parte del coste debido a que las empresas compradora del pagaré lo comprará por un precio mas bajo al que inicialmente estaba convenido o en su caso se le cobrará al tomador una suma por llevar a cabo el servicio.
 
+https://www.barefootbooks.com/profile/85976
+https://www.readability.com/reading-list
+http://www.altova.com/forum/default.aspx?g=profile&u=1100019122
+http://forum.kanu.de/member.php?u=10078
+http://blenderartists.org/forum/member.php?262342-Boris78
+http://www.bizcommunity.com/Profile/thomaseli
+https://kdp.amazon.com/community/profile.jspa?userID=1021293
+http://designspiration.net/pagare/
+
+
+
+http://www.sbnation.com/users/Boris45
+
+http://www.sinfest.net/phpbb2/profile.php?mode=viewprofile&u=63116
+
+http://www.smackjeeves.com/profile.php?id=244676
+https://www.spalding-labs.com/members/thibaultp_2d00_18495/bio/default.aspx
+http://www.dpreview.com/members/2338848693/overview
