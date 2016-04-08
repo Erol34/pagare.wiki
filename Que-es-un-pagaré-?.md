@@ -24,6 +24,8 @@ http://blenderartists.org/forum/member.php?262342-Boris78
 http://www.bizcommunity.com/Profile/thomaseli
 https://kdp.amazon.com/community/profile.jspa?userID=1021293
 http://designspiration.net/pagare/
+http://forums.oreilly.com/user/75813-pagare/
+https://www.socialstrata.com/member/439703668856408845
 
 
 
