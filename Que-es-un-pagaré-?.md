@@ -12,9 +12,9 @@ Empresas de créditos o bancos que ofrecen sus servicios de descuento de pagaré
 
 ### ¿Ventajas y desventajas de descontar un pagaré?
 
-Que son las ventajas y desventajas del descuento de pagarés  para las personas y para las empresas. la ventaja principal por  un descuento de pagarés tiene que ver con que el tomador del pagaré requiere de liquidez  lo vende antes de que llegue su fecha de vencimiento para que se adelanta el cobro del mismo y obtiene  el dinero más rapidp
+Que son las ventajas y desventajas del descuento de pagarés  para las personas y para las empresas. la ventaja principal por  un descuento de pagarés tiene que ver con que el tomador del pagaré requiere de liquidez  lo vende antes de que llegue su fecha de vencimiento para que se adelanta el cobro del mismo y obtiene  el dinero más rapido 
 
-La desventaja de esto es que adelantar el cobro de una factura tiene un precio y por consecuencia el margen de  beneficio de la empresa que adelante el cobro bajarà. La empresa que se encarga de descontar el pagaré se lleva una pequeña parte del coste debido a que las empresas compradora del pagaré lo comprará por un precio mas bajo al que inicialmente estaba convenido o en su caso se le cobrará al tomador una suma por llevar a cabo el servicio.
+La desventaja de esto es que adelantar el cobro de una factura tiene un precio y por consecuencia el margen de  beneficio de la empresa que adelante el cobro bajarà. La empresa que se encarga de descontar el pagaré se lleva una pequeña parte del coste debido a que las empresas compradora del pagaré lo comprará por un precio mas bajo al que inicialmente estaba convenido o en su caso se le cobrará al tomador una suma por llevar a cabo el servicio. Hay varios tipos de [financiación para empresas](http://iberfinanzas.com/).
 
 
 
